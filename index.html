@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>NEON OUTBREAK</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="vignette"></div>
+  <div id="damage"></div>
+  <div id="crosshair"><i></i><b></b></div>
+
+  <header id="hud">
+    <div class="brand"><span>N</span><div><b>NEON</b><small>OUTBREAK</small></div></div>
+    <div class="wave"><small>SECTOR 7 // WAVE</small><strong id="wave">01</strong></div>
+  </header>
+
+  <aside id="status">
+    <div class="health"><small>VITALITY</small><strong id="health">100</strong><div class="bar"><i id="healthBar"></i></div></div>
+    <div class="ammo"><small>MAG / RESERVE</small><strong><b id="ammo">12</b><em id="reserve">84</em></strong></div>
+  </aside>
+
+  <div id="objective"><small>OBJECTIVE</small><strong id="objectiveText">ELIMINATE HOSTILES</strong></div>
+  <div id="minimap"><canvas id="map" width="150" height="150"></canvas></div>
+  <div id="killfeed"></div>
+
+  <div id="menu" class="panel open">
+    <div class="menu-copy">
+      <p class="eyebrow">QUARANTINE ZONE // 2077</p>
+      <h1>NEON<br><span>OUTBREAK</span></h1>
+      <p class="lede">The sector is overrun. Hold the line.<br>Nothing leaves alive.</p>
+      <button id="start" class="primary"><span>DEPLOY</span><kbd>ENTER</kbd></button>
+      <div class="controls"><b>WASD</b> MOVE <b>SHIFT</b> SPRINT <b>MOUSE</b> AIM <b>R</b> RELOAD</div>
+    </div>
+  </div>
+
+  <div id="gameOver" class="panel">
+    <div class="menu-copy"><p class="eyebrow">SIGNAL LOST</p><h1>SECTOR<br><span>OVERRUN</span></h1>
+      <p class="lede">Eliminations <b id="finalKills">0</b><br>Longest wave <b id="finalWave">1</b></p>
+      <button id="restart" class="primary"><span>REDEPLOY</span><kbd>ENTER</kbd></button>
+    </div>
+  </div>
+
+  <div id="pause" class="panel"><div class="menu-copy"><p class="eyebrow">SYSTEM</p><h1>PAUSED</h1><button id="resume" class="primary"><span>RESUME</span><kbd>ESC</kbd></button></div></div>
+
+  <div id="mobile"><button data-key="KeyW">▲</button><button data-key="KeyA">◀</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button><button id="fire">FIRE</button></div>
+
+  <script src="game.js"></script>
+</body>
+</html>

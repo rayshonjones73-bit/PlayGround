@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AFTERLIGHT: FRONTIER</string>
+    <string name="title_activity_main">AFTERLIGHT: FRONTIER</string>
+    <string name="package_name">com.afterlight.frontier</string>
+    <string name="custom_url_scheme">com.afterlight.frontier</string>
+</resources>

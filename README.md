@@ -16,3 +16,22 @@
 - 👤 [Explore the creator's projects](https://go.ondev.store/rayshonjones73-bit).
 - 🌍 [Create with OMGithub](https://go.ondev.store/).
 <!-- omgithub:readme:end -->
+
+## Android builds
+
+This project uses Capacitor to package the game for Android. Node.js 22+ and Android SDK 36 are required.
+
+```sh
+npm install
+npm run android:sync
+npm run android:debug
+npm run android:bundle
+```
+
+Outputs:
+
+- Debug APK: `android/app/build/outputs/apk/debug/app-debug.apk` (debug-signed, for testing)
+- Release AAB: `android/app/build/outputs/bundle/release/app-release.aab` (requires an upload key before Play Console upload)
+
+The release AAB is not signed for Play upload until a developer-owned upload keystore is configured. Keep that key and its passwords private and backed up. Update `versionCode` in `android/app/build.gradle` for every Play release.
+
